@@ -3,13 +3,14 @@
 
 engine_repo: Open-Scholar-Nexus/oaktree-sapling
 
-# The engine release this paper runs, and the commit its tag points at; CI refuses any other.
+# The engine release that this paper runs, and the commit that its tag points at. CI refuses any
+# other.
 # Written together by `oak bootstrap` and `oak upgrade`.
-engine_version: v1.0.0-dev.1
-engine_commit: "a7a7b80f37511ee6b27ba59ebf5c6cec036a8470"
+engine_version: v1.0.0-dev.2
+engine_commit: 27e0452f67e2e2cac1cd04e636b6bb106adb71bc
 
 # "." when this repository is the journal
 journal_repo: Open-Scholar-Nexus/conformance-journal
 
-# The oldest engine these workflows run with; the engine action refuses an older engine_version
+# The oldest engine these workflows run with
 min_engine_version: v0.4.0-dev.6 # the first with `oak release deposit`; pinned.ts DEPOSIT_MIN_VERSION
