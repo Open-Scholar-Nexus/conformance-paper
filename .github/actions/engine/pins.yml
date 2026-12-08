@@ -1,4 +1,4 @@
-# The engine and journal repositories, read by CI and local oak. Gated: both select code.
+# The engine and the journal that this paper uses.
 # https://scholar.nexus/oaktree-sapling/design/paper-ci#design-paper-ci-engine-ref
 
 engine_repo: Open-Scholar-Nexus/oaktree-sapling
@@ -6,11 +6,8 @@ engine_repo: Open-Scholar-Nexus/oaktree-sapling
 # The engine release that this paper runs, and the commit that its tag points at. CI refuses any
 # other.
 # Written together by `oak bootstrap` and `oak upgrade`.
-engine_version: v1.0.0-dev.3
-engine_commit: d793ec6de5d3dbff5cf5527f35c57d40fd596d42
+engine_version: v1.0.0-dev.5
+engine_commit: d702a44a9ae09f67d9796e3b2332b2a93ce31c9b
 
 # "." when this repository is the journal
 journal_repo: Open-Scholar-Nexus/conformance-journal
-
-# The oldest engine these workflows run with
-min_engine_version: v0.4.0-dev.6 # the first with `oak release deposit`; pinned.ts DEPOSIT_MIN_VERSION
