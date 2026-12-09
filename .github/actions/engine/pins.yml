@@ -6,8 +6,8 @@ engine_repo: Open-Scholar-Nexus/oaktree-sapling
 # The engine release that this paper runs, and the commit that its tag points at. CI refuses any
 # other.
 # Written together by `oak bootstrap` and `oak upgrade`.
-engine_version: v1.0.0-dev.11
-engine_commit: 9a97eef645df6ad951e3b7b28b601671a7ee5f11
+engine_version: v1.0.0
+engine_commit: 94221897abe3663a81f2e44c492807012b657e7b
 
 # "." when this repository is the journal
 journal_repo: Open-Scholar-Nexus/conformance-journal
