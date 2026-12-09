@@ -22,9 +22,6 @@ project:
         - conceptualization
         - software
         - writing - original draft
-  keywords:
-    - fixtures
-    - engine
   bibliography:
     - bib.bib
   options:
