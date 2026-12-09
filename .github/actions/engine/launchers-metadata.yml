@@ -2,6 +2,6 @@
 # https://scholar.nexus/oaktree-sapling/design/paper-ci#design-paper-ci-min-engine
 
 # The release that these workflows come from.
-launchers_version: v1.0.0-dev.5
+launchers_version: v1.0.0-dev.6
 # The oldest engine that these workflows are compatible with.
 min_engine_version: v0.4.0-dev.6
